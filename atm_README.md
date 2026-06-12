@@ -99,7 +99,7 @@ Current Balance: ₹500
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@your-username](https://github.com/your-username)
+- GitHub: [@your-username](https://github.com/Anto-sujin)
 
 ---
 
